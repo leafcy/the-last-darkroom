@@ -1,0 +1,338 @@
+[
+  {
+    "key": "caveat",
+    "kind": "font",
+    "urls": [
+      "/the-last-darkroom/assets/fonts/caveat.woff2"
+    ]
+  },
+  {
+    "key": "crack",
+    "kind": "svg",
+    "urls": [
+      "/the-last-darkroom/assets/props/crack.svg"
+    ]
+  },
+  {
+    "key": "fig_ilse",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/figures/fig_ilse.webp"
+    ]
+  },
+  {
+    "key": "fig_june",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/figures/fig_june.webp"
+    ]
+  },
+  {
+    "key": "fig_mara_back",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/figures/fig_mara_back.webp"
+    ]
+  },
+  {
+    "key": "fig_mara_body",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/figures/fig_mara_body.webp"
+    ]
+  },
+  {
+    "key": "fig_mara_hand",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/figures/fig_mara_hand.webp"
+    ]
+  },
+  {
+    "key": "fig_tomas",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/figures/fig_tomas.webp"
+    ]
+  },
+  {
+    "key": "ibm-plex-mono",
+    "kind": "font",
+    "urls": [
+      "/the-last-darkroom/assets/fonts/ibm-plex-mono.woff2"
+    ]
+  },
+  {
+    "key": "plate_clubroom",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/plates/plate_clubroom.webp"
+    ]
+  },
+  {
+    "key": "plate_window_night",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/plates/plate_window_night.webp"
+    ]
+  },
+  {
+    "key": "refl_mara_camera",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/figures/refl_mara_camera.webp"
+    ]
+  },
+  {
+    "key": "room_bg",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/room_bg.webp"
+    ]
+  },
+  {
+    "key": "special-elite",
+    "kind": "font",
+    "urls": [
+      "/the-last-darkroom/assets/fonts/special-elite.woff2"
+    ]
+  },
+  {
+    "key": "st_board",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/st_board.webp"
+    ]
+  },
+  {
+    "key": "st_board_shadow",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/st_board_shadow.webp"
+    ]
+  },
+  {
+    "key": "st_bottle_empty",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/st_bottle_empty.webp"
+    ]
+  },
+  {
+    "key": "st_bottle_empty_shadow",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/st_bottle_empty_shadow.webp"
+    ]
+  },
+  {
+    "key": "st_bottle_full",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/st_bottle_full.webp"
+    ]
+  },
+  {
+    "key": "st_bottle_full_shadow",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/st_bottle_full_shadow.webp"
+    ]
+  },
+  {
+    "key": "st_card",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/st_card.webp"
+    ]
+  },
+  {
+    "key": "st_card_shadow",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/st_card_shadow.webp"
+    ]
+  },
+  {
+    "key": "st_contact_sheet",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/st_contact_sheet.webp"
+    ]
+  },
+  {
+    "key": "st_contact_sheet_shadow",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/st_contact_sheet_shadow.webp"
+    ]
+  },
+  {
+    "key": "st_easel_tape",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/st_easel_tape.webp"
+    ]
+  },
+  {
+    "key": "st_easel_tape_shadow",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/st_easel_tape_shadow.webp"
+    ]
+  },
+  {
+    "key": "st_enlarger",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/st_enlarger.webp"
+    ]
+  },
+  {
+    "key": "st_enlarger_shadow",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/st_enlarger_shadow.webp"
+    ]
+  },
+  {
+    "key": "st_loupe",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/st_loupe.webp"
+    ]
+  },
+  {
+    "key": "st_loupe_shadow",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/st_loupe_shadow.webp"
+    ]
+  },
+  {
+    "key": "st_paper",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/st_paper.webp"
+    ]
+  },
+  {
+    "key": "st_paper_shadow",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/st_paper_shadow.webp"
+    ]
+  },
+  {
+    "key": "st_pin",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/st_pin.webp"
+    ]
+  },
+  {
+    "key": "st_pin_shadow",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/st_pin_shadow.webp"
+    ]
+  },
+  {
+    "key": "st_slot",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/st_slot.webp"
+    ]
+  },
+  {
+    "key": "st_slot_shadow",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/st_slot_shadow.webp"
+    ]
+  },
+  {
+    "key": "st_tongs",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/st_tongs.webp"
+    ]
+  },
+  {
+    "key": "st_tongs_shadow",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/st_tongs_shadow.webp"
+    ]
+  },
+  {
+    "key": "st_tray_dev",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/st_tray_dev.webp"
+    ]
+  },
+  {
+    "key": "st_tray_dev_shadow",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/st_tray_dev_shadow.webp"
+    ]
+  },
+  {
+    "key": "st_tray_fix",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/st_tray_fix.webp"
+    ]
+  },
+  {
+    "key": "st_tray_fix_shadow",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/st_tray_fix_shadow.webp"
+    ]
+  },
+  {
+    "key": "st_tray_stop",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/st_tray_stop.webp"
+    ]
+  },
+  {
+    "key": "st_tray_stop_shadow",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/st_tray_stop_shadow.webp"
+    ]
+  },
+  {
+    "key": "st_watch",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/st_watch.webp"
+    ]
+  },
+  {
+    "key": "st_watch_detail",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/st_watch_detail.webp"
+    ]
+  },
+  {
+    "key": "st_watch_glare",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/st_watch_glare.webp"
+    ]
+  },
+  {
+    "key": "st_watch_shadow",
+    "kind": "image",
+    "urls": [
+      "/the-last-darkroom/assets/room/st_watch_shadow.webp"
+    ]
+  }
+]

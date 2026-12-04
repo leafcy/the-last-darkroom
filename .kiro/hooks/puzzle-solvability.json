@@ -1,0 +1,27 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Puzzle solvability check on save",
+      "description": "Req 3.4 / 16.2: when the agent saves puzzle, frame, hint or story data (or a schema), validate everything and simulate the clue graph under worst-case chemistry. Non-zero exit sends stderr back to the agent.",
+      "trigger": "PostFileSave",
+      "matcher": "src/data/((puzzles|frames|schema)/.*|hints|story)\\.json$",
+      "action": {
+        "type": "command",
+        "command": "npm run --silent check:puzzles"
+      },
+      "timeout": 60
+    },
+    {
+      "name": "Puzzle solvability check on create",
+      "description": "Same check when the agent creates a new data file.",
+      "trigger": "PostFileCreate",
+      "matcher": "src/data/((puzzles|frames|schema)/.*|hints|story)\\.json$",
+      "action": {
+        "type": "command",
+        "command": "npm run --silent check:puzzles"
+      },
+      "timeout": 60
+    }
+  ]
+}

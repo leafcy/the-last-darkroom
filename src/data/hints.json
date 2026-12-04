@@ -1,0 +1,31 @@
+{
+  "$schema": "./schema/hints.schema.json",
+  "p1_develop": {
+    "t2": "Watch the right chair back.",
+    "t3": {
+      "assist": "watchTicks"
+    },
+    "t4": "Lift when the hand shows."
+  },
+  "p2_dodge": {
+    "t2": "Shade just the window.",
+    "t3": {
+      "assist": "discShadow"
+    },
+    "t4": "Release before lights out."
+  },
+  "p3_overlay": {
+    "t2": "Line up all four notches.",
+    "t3": {
+      "assist": "notchGlow"
+    },
+    "t4": "Find the name at seat 4."
+  },
+  "p4_reprint": {
+    "t2": "Print the right border too.",
+    "t3": {
+      "assist": "cropGuide"
+    },
+    "t4": "Widen to show her and 14A."
+  }
+}

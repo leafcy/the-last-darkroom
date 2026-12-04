@@ -1,0 +1,204 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "frame.schema.json",
+  "type": "object",
+  "required": [
+    "id",
+    "edgeCode",
+    "size",
+    "layers"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^f[0-9]+a?$"
+    },
+    "edgeCode": {
+      "type": "string",
+      "pattern": "^ORION 400  [0-9]+A?$"
+    },
+    "size": {
+      "type": "object",
+      "required": [
+        "w",
+        "h"
+      ],
+      "properties": {
+        "w": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "h": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "layers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "type",
+          "id"
+        ],
+        "properties": {
+          "type": {
+            "enum": [
+              "image",
+              "text",
+              "watch",
+              "stain"
+            ]
+          },
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9_]+$"
+          },
+          "key": {
+            "type": "string",
+            "pattern": "^(plate|fig|refl|prop)_[a-z0-9_]+$"
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "font": {
+            "enum": [
+              "caveat",
+              "special-elite",
+              "ibm-plex-mono"
+            ]
+          },
+          "anchor": {
+            "type": "object",
+            "required": [
+              "x",
+              "y"
+            ],
+            "properties": {
+              "x": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "y": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              }
+            },
+            "additionalProperties": false
+          },
+          "size": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "scale": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "angle": {
+            "type": "number"
+          },
+          "group": {
+            "type": "string",
+            "pattern": "^[a-z0-9_]+$"
+          },
+          "card": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "image"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "key"
+              ],
+              "not": {
+                "anyOf": [
+                  {
+                    "required": [
+                      "text"
+                    ]
+                  },
+                  {
+                    "required": [
+                      "font"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "text"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "text",
+                "font",
+                "anchor",
+                "size"
+              ],
+              "not": {
+                "required": [
+                  "key"
+                ]
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "watch"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "anchor",
+                "scale"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "stain"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "anchor",
+                "size"
+              ]
+            }
+          }
+        ]
+      },
+      "minItems": 1
+    },
+    "$schema": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

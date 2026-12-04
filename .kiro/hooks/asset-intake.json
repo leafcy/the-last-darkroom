@@ -1,0 +1,27 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Asset intake: naming, size, preload manifest",
+      "description": "Req 17.2: when the agent adds an asset under public/assets, check prefix-based snake_case naming and size limits, then regenerate src/data/preload-manifest.json. File hooks fire only for agent changes; after adding files by hand, run `npm run assets:check` yourself.",
+      "trigger": "PostFileCreate",
+      "matcher": "public/assets/.*\\.(webp|png|jpg|jpeg|svg|woff2|ogg|mp3|wav)$",
+      "action": {
+        "type": "command",
+        "command": "npm run --silent assets:check"
+      },
+      "timeout": 60
+    },
+    {
+      "name": "Asset removal: regenerate preload manifest",
+      "description": "Keep the manifest in sync when the agent deletes an asset.",
+      "trigger": "PostFileDelete",
+      "matcher": "public/assets/.*\\.(webp|png|jpg|jpeg|svg|woff2|ogg|mp3|wav)$",
+      "action": {
+        "type": "command",
+        "command": "npm run --silent assets:check"
+      },
+      "timeout": 60
+    }
+  ]
+}

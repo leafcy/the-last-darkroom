@@ -1,0 +1,34 @@
+{
+  "name": "the-last-darkroom",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": "^24.0.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "vite build",
+    "test": "vitest run --passWithNoTests",
+    "check:puzzles": "tsx scripts/check-puzzles.ts",
+    "assets:check": "tsx scripts/check-assets.ts",
+    "smoke": "tsx scripts/smoke.ts",
+    "verify": "npm run typecheck && npm test && npm run check:puzzles && npm run build && npm run smoke",
+    "deploy": "gh workflow run deploy.yml --ref main"
+  },
+  "dependencies": {
+    "phaser": "3.90.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "@types/node": "^26.6.11",
+    "ajv": "8.20.0",
+    "fast-check": "4.11.0",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2",
+    "vite": "8.4.1",
+    "vitest": "5.1.2"
+  }
+}

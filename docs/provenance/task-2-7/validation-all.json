@@ -1,0 +1,157 @@
+[
+  {
+    "name": "fig_ilse.webp",
+    "bytes": 29330,
+    "bounds": [
+      238,
+      330,
+      436,
+      668
+    ],
+    "transform": {
+      "box": [
+        238,
+        330,
+        436,
+        668
+      ],
+      "tones": [
+        2,
+        174
+      ]
+    }
+  },
+  {
+    "name": "fig_tomas.webp",
+    "bytes": 29880,
+    "bounds": [
+      559,
+      333,
+      791,
+      668
+    ],
+    "transform": {
+      "box": [
+        559,
+        333,
+        791,
+        668
+      ],
+      "tones": [
+        4,
+        187
+      ]
+    }
+  },
+  {
+    "name": "fig_june.webp",
+    "bytes": 39764,
+    "bounds": [
+      909,
+      307,
+      1111,
+      668
+    ],
+    "transform": {
+      "box": [
+        909,
+        307,
+        1111,
+        668
+      ],
+      "tones": [
+        2,
+        177
+      ]
+    }
+  },
+  {
+    "name": "fig_mara_body.webp",
+    "bytes": 67978,
+    "bounds": [
+      1295,
+      249,
+      1689,
+      719
+    ],
+    "transform": {
+      "box": [
+        1210,
+        249,
+        1689,
+        668
+      ],
+      "split": [
+        0,
+        437,
+        1474,
+        568
+      ],
+      "shared_source": "mara_combined.png"
+    }
+  },
+  {
+    "name": "fig_mara_hand.webp",
+    "bytes": 12360,
+    "bounds": [
+      1210,
+      437,
+      1474,
+      530
+    ],
+    "transform": {
+      "box": [
+        1210,
+        249,
+        1689,
+        668
+      ],
+      "split": [
+        0,
+        437,
+        1474,
+        568
+      ],
+      "shared_source": "mara_combined.png"
+    }
+  },
+  {
+    "name": "fig_mara_back.webp",
+    "bytes": 200390,
+    "bounds": [
+      1080,
+      320,
+      1668,
+      1200
+    ],
+    "transform": {
+      "box": [
+        1080,
+        320,
+        1668,
+        1190
+      ],
+      "calibration": "hair, camera, and tripod feet; darker photographic grayscale"
+    }
+  },
+  {
+    "name": "refl_mara_camera.webp",
+    "bytes": 62670,
+    "bounds": [
+      1118,
+      252,
+      1465,
+      640
+    ],
+    "transform": {
+      "box": [
+        1118,
+        252,
+        1465,
+        640
+      ],
+      "calibration": "camera and bare wrist; reflection already pictured in mirror orientation",
+      "alpha": 0.7
+    }
+  }
+]

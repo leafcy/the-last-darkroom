@@ -1,0 +1,12 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Verify after each spec task",
+      "description": "After a spec task finishes: typecheck, unit + golden-path tests, puzzle check, production build and headless smoke test. Failures go back to the agent so it fixes them before the next task.",
+      "trigger": "PostTaskExec",
+      "action": { "type": "command", "command": "npm run --silent verify" },
+      "timeout": 300
+    }
+  ]
+}

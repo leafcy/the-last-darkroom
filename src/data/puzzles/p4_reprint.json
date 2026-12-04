@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/puzzle.schema.json",
+  "id": "p4_reprint",
+  "kind": "reprint",
+  "frame": "f14a",
+  "chemCost": 0,
+  "critical": true,
+  "requiredExposureS": 8,
+  "presetCrop": {
+    "x": 0.0,
+    "y": 0.0,
+    "w": 0.78,
+    "h": 1.0
+  },
+  "layers": [
+    {
+      "layerId": "plate",
+      "revealStart": 3,
+      "peakStart": 10,
+      "peakEnd": 22,
+      "fogStart": 26,
+      "lumaDelta": 0.6
+    },
+    {
+      "layerId": "mara",
+      "revealStart": 6,
+      "peakStart": 12,
+      "peakEnd": 20,
+      "fogStart": 24,
+      "lumaDelta": 0.25,
+      "clue": "clue_full_print",
+      "mustContain": [
+        {
+          "x": 0.72,
+          "y": 0.1,
+          "w": 0.2,
+          "h": 0.75
+        },
+        {
+          "x": 0.8,
+          "y": 0.0,
+          "w": 0.2,
+          "h": 0.08
+        }
+      ]
+    }
+  ],
+  "yields": [
+    "clue_full_print"
+  ]
+}

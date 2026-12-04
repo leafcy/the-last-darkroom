@@ -1,0 +1,10 @@
+{
+  "$schema": "../schema/frame.schema.json",
+  "id": "f11",
+  "edgeCode": "ORION 400  11",
+  "size": { "w": 1800, "h": 1200 },
+  "layers": [
+    { "type": "image", "id": "plate",     "key": "plate_clubroom" },
+    { "type": "image", "id": "maraback",  "key": "fig_mara_back" }
+  ]
+}

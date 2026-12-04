@@ -1,0 +1,32 @@
+{
+  "$schema": "../schema/frame.schema.json",
+  "id": "f13",
+  "edgeCode": "ORION 400  13",
+  "size": {
+    "w": 1800,
+    "h": 1200
+  },
+  "layers": [
+    {
+      "type": "image",
+      "id": "plate",
+      "key": "plate_window_night"
+    },
+    {
+      "type": "image",
+      "id": "reflection",
+      "key": "refl_mara_camera"
+    },
+    {
+      "type": "watch",
+      "id": "watch",
+      "anchor": {
+        "x": 0.6633,
+        "y": 0.4344
+      },
+      "scale": 0.215,
+      "angle": 37,
+      "group": "reflection"
+    }
+  ]
+}

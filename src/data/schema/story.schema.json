@@ -1,0 +1,129 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "story.schema.json",
+  "type": "object",
+  "required": [
+    "openingQuestion",
+    "reserveLabel",
+    "easelTapeNote",
+    "creditsLine",
+    "restartLabel",
+    "clueBoard",
+    "clues",
+    "printedByLabel"
+  ],
+  "properties": {
+    "openingQuestion": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reserveLabel": {
+      "type": "string"
+    },
+    "easelTapeNote": {
+      "type": "string"
+    },
+    "creditsLine": {
+      "type": "string"
+    },
+    "restartLabel": {
+      "type": "string"
+    },
+    "clueBoard": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minProperties": 1,
+      "propertyNames": {
+        "pattern": "^clue_[a-z_]+$"
+      }
+    },
+    "clues": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/clue"
+      }
+    },
+    "$schema": {
+      "type": "string"
+    },
+    "printedByLabel": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "clue": {
+      "type": "object",
+      "required": [
+        "id",
+        "requires",
+        "critical",
+        "source"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^clue_[a-z_]+$"
+        },
+        "requires": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^clue_[a-z_]+$"
+          },
+          "uniqueItems": true
+        },
+        "critical": {
+          "type": "boolean"
+        },
+        "source": {
+          "oneOf": [
+            {
+              "type": "object",
+              "required": [
+                "kind",
+                "puzzle"
+              ],
+              "properties": {
+                "kind": {
+                  "enum": [
+                    "print",
+                    "overlay"
+                  ]
+                },
+                "puzzle": {
+                  "type": "string",
+                  "pattern": "^p[1-4]_[a-z]+$"
+                }
+              },
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "required": [
+                "kind",
+                "frame"
+              ],
+              "properties": {
+                "kind": {
+                  "const": "loupe"
+                },
+                "frame": {
+                  "type": "string",
+                  "pattern": "^f[0-9]+a?$"
+                }
+              },
+              "additionalProperties": false
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

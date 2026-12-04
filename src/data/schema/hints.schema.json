@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hints.schema.json",
+  "type": "object",
+  "patternProperties": {
+    "^p[1-4]_[a-z]+$": {
+      "type": "object",
+      "required": [
+        "t2",
+        "t3",
+        "t4"
+      ],
+      "properties": {
+        "t2": {
+          "type": "string",
+          "minLength": 1
+        },
+        "t3": {
+          "type": "object",
+          "required": [
+            "assist"
+          ],
+          "properties": {
+            "assist": {
+              "enum": [
+                "watchTicks",
+                "discShadow",
+                "notchGlow",
+                "cropGuide"
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "t4": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false,
+  "required": [
+    "p1_develop",
+    "p2_dodge",
+    "p3_overlay",
+    "p4_reprint"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    }
+  }
+}

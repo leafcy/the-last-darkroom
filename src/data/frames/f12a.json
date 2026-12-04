@@ -1,0 +1,64 @@
+{
+  "$schema": "../schema/frame.schema.json",
+  "id": "f12a",
+  "edgeCode": "ORION 400  12A",
+  "size": {
+    "w": 1800,
+    "h": 1200
+  },
+  "layers": [
+    {
+      "type": "image",
+      "id": "plate",
+      "key": "plate_clubroom"
+    },
+    {
+      "type": "text",
+      "id": "name1",
+      "text": "Ilse",
+      "font": "special-elite",
+      "anchor": {
+        "x": 0.187,
+        "y": 0.6
+      },
+      "size": 0.034,
+      "card": true
+    },
+    {
+      "type": "text",
+      "id": "name2",
+      "text": "Tomas",
+      "font": "special-elite",
+      "anchor": {
+        "x": 0.375,
+        "y": 0.6
+      },
+      "size": 0.034,
+      "card": true
+    },
+    {
+      "type": "text",
+      "id": "name3",
+      "text": "June",
+      "font": "special-elite",
+      "anchor": {
+        "x": 0.56,
+        "y": 0.6
+      },
+      "size": 0.034,
+      "card": true
+    },
+    {
+      "type": "text",
+      "id": "name4",
+      "text": "Mara",
+      "font": "special-elite",
+      "anchor": {
+        "x": 0.747,
+        "y": 0.6
+      },
+      "size": 0.034,
+      "card": true
+    }
+  ]
+}

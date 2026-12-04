@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/puzzle.schema.json",
+  "id": "p3_overlay",
+  "kind": "overlay",
+  "frame": "f12",
+  "chemCost": 0,
+  "critical": true,
+  "layers": [],
+  "overlay": {
+    "top": "f12a",
+    "bottom": "f12",
+    "notchesTop": [
+      { "x": 0.08, "y": 0.04 },
+      { "x": 0.92, "y": 0.04 },
+      { "x": 0.08, "y": 0.96 },
+      { "x": 0.92, "y": 0.96 }
+    ],
+    "notchesBottom": [
+      { "x": 0.08, "y": 0.04 },
+      { "x": 0.92, "y": 0.04 },
+      { "x": 0.08, "y": 0.96 },
+      { "x": 0.92, "y": 0.96 }
+    ],
+    "snapTolerance": 0.04
+  },
+  "yields": ["clue_name_mara"]
+}

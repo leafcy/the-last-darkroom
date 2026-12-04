@@ -1,0 +1,71 @@
+{
+  "$schema": "./schema/story.schema.json",
+  "openingQuestion": "Who was cut out?",
+  "reserveLabel": "Reserve. — M.",
+  "easelTapeNote": "Find out who first.",
+  "creditsLine": "For everyone who was cropped out.",
+  "restartLabel": "Print again",
+  "printedByLabel": "Printed by: ____",
+  "clueBoard": {
+    "clue_extra_hand": "Chair 4. A hand and a light knitted cuff.",
+    "clue_frame_wider": "Frame 14A extends further than the print.",
+    "clue_cracked_watch": "Window reflection. Light cardigan. Cracked watch.",
+    "clue_name_mara": "Seat 4: Mara.",
+    "clue_full_print": "Full frame 14A."
+  },
+  "clues": [
+    {
+      "id": "clue_extra_hand",
+      "requires": [],
+      "critical": true,
+      "source": {
+        "kind": "print",
+        "puzzle": "p1_develop"
+      }
+    },
+    {
+      "id": "clue_frame_wider",
+      "requires": [
+        "clue_extra_hand"
+      ],
+      "critical": true,
+      "source": {
+        "kind": "loupe",
+        "frame": "f14a"
+      }
+    },
+    {
+      "id": "clue_cracked_watch",
+      "requires": [
+        "clue_frame_wider"
+      ],
+      "critical": true,
+      "source": {
+        "kind": "print",
+        "puzzle": "p2_dodge"
+      }
+    },
+    {
+      "id": "clue_name_mara",
+      "requires": [
+        "clue_cracked_watch"
+      ],
+      "critical": true,
+      "source": {
+        "kind": "overlay",
+        "puzzle": "p3_overlay"
+      }
+    },
+    {
+      "id": "clue_full_print",
+      "requires": [
+        "clue_name_mara"
+      ],
+      "critical": true,
+      "source": {
+        "kind": "print",
+        "puzzle": "p4_reprint"
+      }
+    }
+  ]
+}

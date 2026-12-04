@@ -1,0 +1,30 @@
+{
+  "$schema": "../schema/puzzle.schema.json",
+  "id": "p1_develop",
+  "kind": "develop",
+  "frame": "f14a",
+  "chemCost": 1,
+  "critical": true,
+  "requiredExposureS": 8,
+  "presetCrop": { "x": 0.0, "y": 0.0, "w": 0.78, "h": 1.0 },
+  "layers": [
+    {
+      "layerId": "plate",
+      "revealStart": 3,
+      "peakStart": 10,
+      "peakEnd": 22,
+      "fogStart": 26,
+      "lumaDelta": 0.6
+    },
+    {
+      "layerId": "hand",
+      "revealStart": 9,
+      "peakStart": 12,
+      "peakEnd": 24,
+      "fogStart": 27,
+      "lumaDelta": 0.32,
+      "clue": "clue_extra_hand"
+    }
+  ],
+  "yields": ["clue_extra_hand"]
+}
